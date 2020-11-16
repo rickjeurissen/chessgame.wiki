@@ -1,4 +1,4 @@
-# Welcome to the chessgame wiki!
+# Welcome to The Impossible Chessgam ewiki!
 
 This project is a hobby project. I got inspired by the Netflix series 'The Queens Gambit' and started playing chess. Eventually I wanted to challenge myself and program my own chess game. The goal back then was to create a fully working chess engine with a simple console UI to be able to play.
 
